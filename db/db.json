@@ -1,0 +1,68 @@
+{
+    "products":[
+        {
+            "id":"1",
+            "Productsname":"Shoe",
+            "Price":800,
+            "Offer":"90%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 152645.png"            
+        },
+        {
+            "id":"2",
+            "Productsname":"Shoe",
+            "Price":700,
+            "Offer":"90%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 152654.png"
+        },
+        {
+            "id":"3",
+            "Productsname":"Shoe",
+            "Price":670,
+            "Offer":"80%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 152711.png"
+        },
+        {
+            "id":"4",
+            "Productsname":"Shoe",
+            "Price":800,
+            "Offer":"45%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 1526918.png"
+        },
+        {
+            "id":"5",
+            "Productsname":"Shoe",
+            "Price":950,
+            "Offer":"90%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 152940.png"
+        },{
+            "id":"6",
+            "Productsname":"Shoe",
+            "Price":740,
+            "Offer":"65%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 152026.png"
+        },{
+
+            "id":"7",
+            "Productsname":"Shoe",
+            "Price":780,
+            "Offer":"75%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 153109.png"
+
+        },
+        {
+            "id":"8",
+            "Productsname":"Shoe",
+            "Price":400,
+            "Offer":"75%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 153258.png"
+
+        },{
+            "id":"9",
+            "Productsname":"Shoe",
+            "Price":500,
+            "Offer":"75%",
+            "Productsource":"/src/assets/Screenshot 2026-06-25 153302.png"
+            
+        }
+    ]
+}
