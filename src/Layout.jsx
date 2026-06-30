@@ -1,6 +1,7 @@
 import React from 'react'
 
 import Navigation from './Navigation'
+import Product from './pages/Product'
 
 const Layout = () => {
   return (
@@ -9,8 +10,11 @@ const Layout = () => {
         <div>
 
         <div>
-            <Navigation></Navigation>
+            <Navigation />
           
+        </div>
+        <div>
+          <Product></Product>
         </div>
 
         </div>

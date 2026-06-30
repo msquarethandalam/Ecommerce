@@ -1,68 +1,95 @@
 {
-    "products":[
-        {
-            "id":"1",
-            "Productsname":"Shoe",
-            "Price":800,
-            "Offer":"90%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 152645.png"            
-        },
-        {
-            "id":"2",
-            "Productsname":"Shoe",
-            "Price":700,
-            "Offer":"90%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 152654.png"
-        },
-        {
-            "id":"3",
-            "Productsname":"Shoe",
-            "Price":670,
-            "Offer":"80%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 152711.png"
-        },
-        {
-            "id":"4",
-            "Productsname":"Shoe",
-            "Price":800,
-            "Offer":"45%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 1526918.png"
-        },
-        {
-            "id":"5",
-            "Productsname":"Shoe",
-            "Price":950,
-            "Offer":"90%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 152940.png"
-        },{
-            "id":"6",
-            "Productsname":"Shoe",
-            "Price":740,
-            "Offer":"65%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 152026.png"
-        },{
-
-            "id":"7",
-            "Productsname":"Shoe",
-            "Price":780,
-            "Offer":"75%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 153109.png"
-
-        },
-        {
-            "id":"8",
-            "Productsname":"Shoe",
-            "Price":400,
-            "Offer":"75%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 153258.png"
-
-        },{
-            "id":"9",
-            "Productsname":"Shoe",
-            "Price":500,
-            "Offer":"75%",
-            "Productsource":"/src/assets/Screenshot 2026-06-25 153302.png"
-            
-        }
-    ]
+  "products": [
+    {
+      "id": "1",
+      "Productsname": "Roader Shoe",
+      "Price": "₹800",
+      "originalprice": 1050,
+      "Offer": "90%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152645.png"
+    },
+    {
+      "id": "2",
+      "Productsname": "Xylem Shoe",
+      "originalprice": 550,
+      "Price": "₹800",
+      "Offer": "90%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152654.png"
+    },
+    {
+      "id": "3",
+      "Productsname": "American Style Shoe",
+      "Price": "₹670",
+      "originalprice": 950,
+      "Offer": "80%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152711.png"
+    },
+    {
+      "id": "4",
+      "Productsname": "Atlas Style Shoe",
+      "Price": "₹800",
+      "originalprice": 1550,
+      "Offer": "45%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152940.png"
+    },
+    {
+      "id": "5",
+      "Productsname": "Italin Style Shoe",
+      "Price": "₹950",
+      "originalprice": 1650,
+      "Offer": "90%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152940.png"
+    },
+    {
+      "id": "6",
+      "Productsname": "Lusiana Style shoe",
+      "Price": "₹740",
+      "originalprice": 1950,
+      "Offer": "65%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152654.png"
+    },
+    {
+      "id": "7",
+      "Productsname": "Indian Style Shoe",
+      "Price": "₹780",
+      "originalprice": 1550,
+      "Offer": "75%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 153109.png"
+    },
+    {
+      "id": "8",
+      "Productsname": "Denmark Style Shoe",
+      "Price": "₹400",
+      "originalprice": 1450,
+      "Offer": "75%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152645.png"
+    },
+    {
+      "id": "9",
+      "Productsname": "Australia style Shoe",
+      "Price": "₹500",
+      "originalprice": 850,
+      "Offer": "75%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 153302.png"
+    }
+  ],
+  "Cart": [
+    {
+      "id": "f7X6i0p4FNc",
+      "Productsname": "Roader Shoe",
+      "Price": "₹800",
+      "originalprice": 1050,
+      "Offer": "90%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 152645.png"
+    },
+    {
+      "id": "FjZz99oS7NE",
+      "Productsname": "Australia style Shoe",
+      "Price": "₹500",
+      "originalprice": 850,
+      "Offer": "75%",
+      "Productsource": "/src/assets/Screenshot 2026-06-25 153302.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
